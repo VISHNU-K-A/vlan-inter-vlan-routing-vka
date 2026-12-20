@@ -51,13 +51,15 @@ The network consists of:
 
 ## Packet Tracer File
 
-The Packet Tracer `.pkt` file is included in this repository for reviewing the topology and configurations.
+Download the complete Cisco Packet Tracer project:
+
+Download VLAN and Inter-VLAN Routing Project (.pkt)
 
 ## Learning Outcomes
 
 - Understanding VLAN segmentation.
 - Configuring access and trunk ports.
 - Understanding 802.1Q encapsulation.
-- Implementing Inter-VLAN Routing.
+- Implementing Inter-VLAN Routing using Router on a Stick.
 - Testing connectivity between different network segments.
-- 
+  
