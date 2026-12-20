@@ -51,9 +51,11 @@ The network consists of:
 
 ## Packet Tracer File
 
-Download the complete Cisco Packet Tracer project:
+## Packet Tracer File
 
-Download VLAN and Inter-VLAN Routing Project (.pkt)
+You can download the complete Cisco Packet Tracer project here:
+
+[⬇ Download VLAN and Inter-VLAN Routing Project (.pkt)](./vlan-inter-vlan-routing.pkt)
 
 ## Learning Outcomes
 
