@@ -32,22 +32,22 @@ The network consists of:
 ## Screenshots
 
 ### Network Topology
-![Network Topology](images/vlan-topology.png)
+![Network Topology](vlan-topology.png)
 
 ### Switch 1 VLAN Configuration
-![Switch 1 VLAN](images/s1-vlan-configuration.png)
+![Switch 1 VLAN](s1-vlan-configuration.png)
 
 ### Switch 2 VLAN Configuration
-![Switch 2 VLAN](images/s2-vlan-configuration.png)
+![Switch 2 VLAN](s2-vlan-configuration.png)
 
 ### Inter-VLAN Routing Configuration
-![Router Configuration](images/inter-vlan-routing-configuration.png)
+![Router Configuration](inter-vlan-routing-configuration.png)
 
 ### Router Interface Status
-![Router Interface Status](images/router-interface-status.png)
+![Router Interface Status](router-interface-status.png)
 
 ### Ping Test
-![Ping Test](images/inter-vlan-ping-test.png)
+![Ping Test](inter-vlan-ping-test.png)
 
 ## Packet Tracer File
 
@@ -60,3 +60,4 @@ The Packet Tracer `.pkt` file is included in this repository for reviewing the t
 - Understanding 802.1Q encapsulation.
 - Implementing Inter-VLAN Routing.
 - Testing connectivity between different network segments.
+- 
